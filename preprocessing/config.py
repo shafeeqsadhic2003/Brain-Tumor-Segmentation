@@ -1,0 +1,1 @@
+DATASET_PATH = r"C:\Users\dell\Desktop\BTS Dataset\BraTS2020_training_data\content\data"
